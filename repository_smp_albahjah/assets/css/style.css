@@ -1,0 +1,106 @@
+/* Palet Warna: Biru, Hijau, Kuning, Cream */
+:root {
+  --bg-cream: #FFFDF5;
+  --cream-soft: #FAF5E4;
+  --blue-primary: #0D6EFD;
+  --blue-dark: #0A4D8C;
+  --green-primary: #198754;
+  --green-soft: #E8F5E9;
+  --yellow-accent: #FFC107;
+  --yellow-soft: #FFF8E1;
+  --text-dark: #1E293B;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Navbar Gradien Biru - Hijau dengan Aksen Kuning */
+.navbar-albahjah {
+  background: linear-gradient(135deg, var(--blue-dark) 0%, var(--green-primary) 100%);
+  border-bottom: 4px solid var(--yellow-accent);
+}
+
+.logo-sekolah {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  background-color: #ffffff;
+  border-radius: 50%;
+  padding: 3px;
+  border: 2px solid var(--yellow-accent);
+}
+
+/* Hero Section */
+.hero-banner {
+  background: linear-gradient(120deg, #E3F2FD 0%, var(--cream-soft) 50%, var(--green-soft) 100%);
+  border-bottom: 2px solid #E2E8F0;
+}
+
+.badge-alamat {
+  background-color: var(--yellow-soft);
+  border: 1px solid var(--yellow-accent);
+  color: #5C4300;
+}
+
+/* Kartu Materi */
+.card-materi {
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-top: 5px solid var(--blue-primary);
+  border-radius: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-materi:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(13, 110, 253, 0.12);
+}
+
+.card-materi.kelas-7 { border-top-color: var(--blue-primary); }
+.card-materi.kelas-8 { border-top-color: var(--green-primary); }
+.card-materi.kelas-9 { border-top-color: var(--yellow-accent); }
+
+.badge-kelas-7 { background-color: var(--blue-primary); color: #fff; }
+.badge-kelas-8 { background-color: var(--green-primary); color: #fff; }
+.badge-kelas-9 { background-color: var(--yellow-accent); color: #1E293B; }
+
+/* Kotak Konten Materi & MathJax */
+.materi-content-box {
+  background-color: #FFFFFF;
+  border-radius: 14px;
+  border: 1px solid #E2E8F0;
+  border-left: 6px solid var(--green-primary);
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.materi-content-box h4 {
+  color: var(--blue-dark);
+  margin-top: 1.25rem;
+  margin-bottom: 0.65rem;
+  font-weight: 700;
+  border-bottom: 2px solid var(--yellow-soft);
+  padding-bottom: 4px;
+}
+
+/* Admin Sidebar / Cards */
+.stat-card-blue { background-color: #EBF5FF; border-left: 5px solid var(--blue-primary); }
+.stat-card-green { background-color: var(--green-soft); border-left: 5px solid var(--green-primary); }
+.stat-card-yellow { background-color: var(--yellow-soft); border-left: 5px solid var(--yellow-accent); }
+
+/* Footer */
+.footer-albahjah {
+  background-color: var(--blue-dark);
+  color: #F8FAFC;
+  border-top: 4px solid var(--yellow-accent);
+}
